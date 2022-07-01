@@ -1,0 +1,108 @@
+# Postgres Database Schema
+
+## `users`
+
+column name| data type | details
+:---------- | :---------: | :----------: 
+`id` | integer | not null, primary key   
+`username`  | string  | not null, indexed, unique     
+`email`   | string   | not null, indexed, unique        
+`password_digest`    | string    | not null
+`session_token`    | string    | not null, indexed, unique 
+`created_at`    | datetime    | not null 
+`updated_at`    | datetime    | not null  
+
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+* `has_many reviews`
+
+## `reviews`  
+
+column name| data type | details
+:---------- | :---------: | :----------: 
+`id` | integer | not null, primary key   
+`author_id`  | integer  | not null, indexed, foreign key
+`do_id`  | integer  | not null, indexed, foreign key 
+`stay_id`  | integer  | not null, indexed, foreign key 
+`eat_id`  | integer  | not null, indexed, foreign key      
+`body`   | text   | not null        
+`created_at`    | datetime    | not null 
+`updated_at`    | datetime    | not null  
+
+* `author_id` references `users`
+* `do_id` references `spots`
+* `stay_id` references `hotels`
+* `eat_id` references `restaurants`
+* index on `author_id`
+* `belongs_to author`
+* `belongs_to eat`
+* `belongs_to do`
+* `belongs_to stay`
+
+
+## `cities`
+
+column name| data type | details
+:---------- | :---------: | :----------: 
+`id` | integer | not null, primary key   
+`cityname`  | string  | not null, indexed, unique     
+`city_info_title`   | text   | not null  
+`city_info_body`   | text   | not null 
+`city_do`   | text   | not null
+`city_stay`   | text   | not null
+`city_eat`   | text   | not null        
+`created_at`    | datetime    | not null 
+`updated_at`    | datetime    | not null 
+
+* `has_many spots`
+* `has_many hotels`
+* `has_many restaurants`
+
+
+## `spots`
+
+column name| data type | details
+:---------- | :---------: | :----------: 
+`id` | integer | not null, primary key   
+`spotname`  | string  | not null, indexed, unique     
+`spot_time`   | text   | not null  
+`spot_info_body`   | text   | not null
+`spot_duration`   | text   | not null 
+`created_at`    | datetime    | not null 
+`updated_at`    | datetime    | not null 
+
+* `has_many reviews`
+
+
+## `hotels`
+
+column name| data type | details
+:---------- | :---------: | :----------: 
+`id` | integer | not null, primary key   
+`hotelname`  | string  | not null, indexed, unique     
+`hotel_info_body`   | text   | not null
+`property_amenities`   | text   | not null 
+`room_features`   | text   | not null 
+`created_at`    | datetime    | not null 
+`updated_at`    | datetime    | not null 
+
+* `has_many reviews`
+
+
+## `restaurants`
+
+column name| data type | details
+:---------- | :---------: | :----------: 
+`id` | integer | not null, primary key   
+`restaurantname`  | string  | not null, indexed, unique     
+`restaurant_time`   | text   | not null  
+`restaurant_info_body`   | text   | not null
+`restaurant_price_range`   | text   | not null 
+`restaurant_cuisines`   | text   | not null
+`restaurant_special_diets`   | text   | not null
+`restaurant_meals`   | text   | not null
+`created_at`    | datetime    | not null 
+`updated_at`    | datetime    | not null 
+
+* `has_many reviews`
