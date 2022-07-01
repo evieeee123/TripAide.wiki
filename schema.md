@@ -25,16 +25,19 @@ column name| data type | details
 `author_id`  | integer  | not null, indexed, foreign key
 `do_id`  | integer  | not null, indexed, foreign key 
 `stay_id`  | integer  | not null, indexed, foreign key 
-`eat_id`  | integer  | not null, indexed, foreign key      
-`body`   | text   | not null        
+`eat_id`  | integer  | not null, indexed, foreign key  
+`review_title`   | text   | not null     
+`review_body`   | text   | not null        
 `created_at`    | datetime    | not null 
 `updated_at`    | datetime    | not null  
 
 * `author_id` references `users`
-* `do_id` references `spots`
-* `stay_id` references `hotels`
-* `eat_id` references `restaurants`
 * index on `author_id`
+* `do_id` references `spots`
+* index on `do_id`
+* `stay_id` references `hotels`
+* index on `stay_id`
+* `eat_id` references `restaurants`
 * `belongs_to author`
 * `belongs_to eat`
 * `belongs_to do`
@@ -106,3 +109,21 @@ column name| data type | details
 `updated_at`    | datetime    | not null 
 
 * `has_many reviews`
+
+
+## `likes`  
+
+column name| data type | details
+:---------- | :---------: | :----------: 
+`id` | integer | not null, primary key   
+`user_id`  | integer  | not null, indexed, foreign key
+`spot_id`  | integer  | not null, indexed, foreign key 
+`hotel_id`  | integer  | not null, indexed, foreign key 
+`restaurant_id`  | integer  | not null, indexed, foreign key      
+`note`   | text   | not null        
+`created_at`    | datetime    | not null 
+`updated_at`    | datetime    | not null  
+
+* `has_many spots`
+* `has_many hotels`
+* `has_many restaurants`
