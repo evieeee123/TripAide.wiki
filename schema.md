@@ -16,6 +16,7 @@ column name| data type | details
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 * `has_many reviews`
+* `has_many likes`
 
 ## `reviews`  
 
@@ -76,6 +77,7 @@ column name| data type | details
 `updated_at`    | datetime    | not null 
 
 * `has_many reviews`
+* `belongs_to cities`
 
 
 ## `hotels`
