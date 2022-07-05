@@ -4,6 +4,6 @@ Welcome to the mytrip wiki!
 
 * [MVP list](https://github.com/evieeee123/mytrip/wiki/MVP-List)
 * [Schema](https://github.com/evieeee123/mytrip/wiki/schema)
-* [Sample State]()
+* [Sample State](https://github.com/evieeee123/mytrip/wiki/sample-state)
 * [Frontend routes and components]()
 * [Backend routes](h)
