@@ -20,6 +20,9 @@ mytrip, a TripAdvisor clone, is an application that helps users to discover wher
 * Logged in users can edit existing reviews
 
 ### **5. Map -Google Maps (07/15/2022, 2 days)**
+* map for each spot
+* map for each hotel
+* map for each restaurant
 
 ### **6. Search (07/17/2022, 1 days)**
 * Users can search for different place
