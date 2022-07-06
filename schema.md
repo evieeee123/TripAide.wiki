@@ -68,7 +68,8 @@ column name| data type | details
 
 column name| data type | details
 :---------- | :---------: | :----------: 
-`id` | integer | not null, primary key   
+`id` | integer | not null, primary key
+`city_id`  | integer  | not null, indexed, foreign key   
 `spotname`  | string  | not null, indexed, unique     
 `spot_time`   | text   | not null  
 `spot_info_body`   | text   | not null
@@ -85,6 +86,7 @@ column name| data type | details
 column name| data type | details
 :---------- | :---------: | :----------: 
 `id` | integer | not null, primary key   
+`city_id`  | integer  | not null, indexed, foreign key
 `hotelname`  | string  | not null, indexed, unique     
 `hotel_info_body`   | text   | not null
 `property_amenities`   | text   | not null 
@@ -93,13 +95,15 @@ column name| data type | details
 `updated_at`    | datetime    | not null 
 
 * `has_many reviews`
+* `belongs_to cities`
 
 
 ## `restaurants`
 
 column name| data type | details
 :---------- | :---------: | :----------: 
-`id` | integer | not null, primary key   
+`id` | integer | not null, primary key
+`city_id`  | integer  | not null, indexed, foreign key   
 `restaurantname`  | string  | not null, indexed, unique     
 `restaurant_time`   | text   | not null  
 `restaurant_info_body`   | text   | not null
@@ -111,9 +115,10 @@ column name| data type | details
 `updated_at`    | datetime    | not null 
 
 * `has_many reviews`
+* `belongs_to cities`
 
 
-## `likes`  
+## `likes` (bonus) 
 
 column name| data type | details
 :---------- | :---------: | :----------: 
