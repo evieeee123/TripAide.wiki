@@ -10,6 +10,9 @@ mytrip, a TripAdvisor clone, is an application that helps users to discover wher
 * Users can't use certain features without logging in (creating reviews)
 
 ### **3. Spots (07/11/2022, 2 days)**
+* Show the different cities
+* Each city contains things to do, where to eat and stay
+* Provide details inside of different page
 
 ### **4. Reviews -CRUD (07/13/2022, 2 days)**
 * Logged in users can create reviews
