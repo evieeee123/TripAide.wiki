@@ -6,4 +6,4 @@ Welcome to the mytrip wiki!
 * [Schema](https://github.com/evieeee123/mytrip/wiki/schema)
 * [Sample State](https://github.com/evieeee123/mytrip/wiki/sample-state)
 * [Frontend routes and components](https://github.com/evieeee123/mytrip/wiki/frontend-routes)
-* [Backend routes](h)
+* [Backend routes](https://github.com/evieeee123/mytrip/wiki/backend-routes)
