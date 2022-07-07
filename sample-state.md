@@ -4,39 +4,98 @@ entities: {
     users: {
         4: {
             id: 4,
-            name: 'Timmy'
+            name: 'Timmy',
+            email: 'timmy@gmail.com'
         }
     },
     cities: {
         1: {
             id: 2,
             cityname: 'San Francisco',
-            cityInfoTitle: 'A galaxy of vibrant neighborhoods connected by cable cars',
-            cityInfoBody: 'San Francisco has a personality as big and bold as the Golden Gate Bridge, but that personality changes neighborhood to neighborhood.',
-            cityDo: 'Places to see, ways to wander, and signature experiences that define San Francisco.',
-            cityStay: 'A mix of the charming, iconic, and modern.',
-            cityEat: 'Quintessential San Francisco restaurants, bars, and beyond.'
+            city_info_title: 'A galaxy of vibrant neighborhoods connected by cable cars',
+            city_info_body: 'San Francisco has a personality as big and bold as the Golden Gate Bridge, but that personality changes neighborhood to neighborhood.',
+            city_do: 'Places to see, ways to wander, and signature experiences that define San Francisco.',
+            city_stay: 'A mix of the charming, iconic, and modern.',
+            city_eat: 'Quintessential San Francisco restaurants, bars, and beyond.'
         }
     },
     spots: {
         1: {
             id: 1,
             spotname: 'Alcatraz Island',
-            spotTime: '10am-5pm',
-            spotInfoBody: "Park rangers conduct tours by recounting the prison's thrilling history along with intriguing anecdotes about Al Capone and other legendary figures that made a 'home' here.",
-            spotDuratuin: '2-3 hours',
-            cityId: 2,
-            authorId: 4
+            spot_time: '10am-5pm',
+            spot_info_body: "Park rangers conduct tours by recounting the prison's thrilling history along with intriguing anecdotes about Al Capone and other legendary figures that made a 'home' here.",
+            spot_duratuin: '2-3 hours',
+            longtitude: -122,
+            latitude: 35,
+            cityId: 2
         },
         2: {
             id: 1,
             spotname: 'California Academy of Sciences',
-            spotTime: '10am-5pm',
-            spotInfoBody: "The world’s only aquarium-planetarium-rainforest-living museum.",
-            spotDuratuin: 'more than 3 hours',
+            spot_time: '10am-5pm',
+            spot_info_body: "The world’s only aquarium-planetarium-rainforest-living museum.",
+            spot_duratuin: 'more than 3 hours',
             cityId: 2
         }
     },
-}
+    hotels: {
+        2: {
+            id: 2,
+            hotelname: 'Argonaut Hotel',
+            hotelInfoBody: 'Located in the heart of San Francisco's Fisherman's Wharf, Argonaut Hotel exudes the true essence of a boutique hotel.',
+            propertyAmenities: 'valetparket Free WIFI Babysitting',
+            roomFeature: 'AC Desk TV Walk-in shower',
+            longtitude: -200,
+            latitude: 40,
+            cityId: 2
+        }
+    },
+    restaurants: {
+        6: {
+            id: 6,
+            restaurantname: 'Fog Harbor Fish House',
+            restaurantTime: '11:00 AM - 10:00 PM',
+            restaurantInfoBody: 'It has been said that "no visit to San Francisco is complete without a meal at Fog Harbor Fish House!"',
+            price: '$15 - $40',
+            cuisines: 'American, Seafood, Soups',
+            specialDiets: 'Vegetarian Friendly, Vegan Options, Gluten Free Options',
+            meals: 'Drinks, Lunch, Dinner',
+            longtitude: -100,
+            latitude: 10,
+            cityId: 2
+        }
+    },
+    reviews: {
+        10: {
+            id: 10,
+            authorId: 4,
+            doId: 2,
+            reviewTitle: 'Always fascinating, and chilling',
+            reviewBody: 'The boat ride to the island was nice. There are a variety of boats … some older and some new, and you randomly get whatever boat shows up.'
+        },
+        11: {
+            id: 11,
+            authorId: 4,
+            eatId: 6,
+            reviewTitle: 'Great food and friendly and professional staff',
+            reviewBody: 'Had a great lunch here. Friendly and professional staff. Nice fresh oysters, and great clam pasta. Can be busy but you can book online easily.'
+        }
+    },
+    photos: {
+        2: {
+            id: 2,
+            eatId: 6
+        }
+    }
+},
+ui: {
+    modal: true / false
+},
+errors: {
+    session: ["Incorrect username or password."],
+    user: ["Password length minimum 6 characters"]
+},
+session: { currUserId: 11 }
 }
 ```
