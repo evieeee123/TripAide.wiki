@@ -11,13 +11,13 @@
 + `/users/:userId`
     - `ProfileComponent`
     - `ReviewIndex`
-+ `/cities`
++ `/cities/:cityId`
     - `CityComponent`
-+ `/spots`
++ `/spots/:spotId`
     - `SpotComponent`
-+ `/hotels`
++ `/hotels/:hotelId`
     - `HotelComponent`
-+ `/restaurants`
++ `/restaurants/:restaurantId`
     - `RestaurantComponent`
 + `/reviews/new`
     - `ReviewForm`
