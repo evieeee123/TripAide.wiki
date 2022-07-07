@@ -2,6 +2,8 @@
 
 + `/`
     - `Splash`
+    - `Search Bar`
+    - `Signin`
 + `/login`
     - `SessionForm`
 + `/signup`
