@@ -36,7 +36,7 @@ entities: {
             spotDuratuin: 'more than 3 hours',
             cityId: 2
         }
-    }
+    },
 }
 }
 ```
