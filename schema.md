@@ -27,8 +27,8 @@ column name| data type | details
 `do_id`  | integer  | not null, indexed, foreign key 
 `stay_id`  | integer  | not null, indexed, foreign key 
 `eat_id`  | integer  | not null, indexed, foreign key  
-`review_title`   | text   | not null     
-`review_body`   | text   | not null        
+`title`   | text   | not null     
+`body`   | text   | not null        
 `created_at`    | datetime    | not null 
 `updated_at`    | datetime    | not null  
 
