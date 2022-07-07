@@ -6,7 +6,6 @@
 ## API Endpoints
 
 ### `users`
-+ `GET /api/users` - returns user infomation
 + `POST /api/users` - sign up
 
 ### `session`
@@ -14,9 +13,19 @@
 + `DELETE /api/session` - log out
 
 ### `reviews`
-+ `GET /api/reviews` - returns relevant reviews (filtered by `data`/`params`)
 + `POST /api/reviews` - create a review
 + `PATCH /api/reviews/:id` - edit a review
 + `DELETE /api/reviews/:id` - remove a review
 
+### `cities`
++ `GET /api/cities` - return relevant spots, hotels, restaurants
+
+### `spots`
++ `GET /api/spots/:spot_id` - return a specific spot
+
+### `hotels`
++ `GET /api/hotels/:hotel_id` - return a specific hotel
+
+### `restaurants`
++ `GET /api/restaurants/:restaurant_id` - return a specific restaurant
 
