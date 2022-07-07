@@ -50,12 +50,12 @@ column name| data type | details
 column name| data type | details
 :---------- | :---------: | :----------: 
 `id` | integer | not null, primary key   
-`cityname`  | string  | not null, indexed, unique     
-`city_info_title`   | text   | not null  
-`city_info_body`   | text   | not null 
-`city_do`   | text   | not null
-`city_stay`   | text   | not null
-`city_eat`   | text   | not null        
+`name`  | string  | not null, indexed, unique     
+`title`   | text   | not null  
+`description`   | text   | not null 
+`do_description`   | text   | not null
+`stay_description`   | text   | not null
+`eat_description`   | text   | not null        
 `created_at`    | datetime    | not null 
 `updated_at`    | datetime    | not null 
 
@@ -71,10 +71,10 @@ column name| data type | details
 :---------- | :---------: | :----------: 
 `id` | integer | not null, primary key
 `city_id`  | integer  | not null, indexed, foreign key   
-`spotname`  | string  | not null, indexed, unique     
-`spot_time`   | text   | not null  
-`spot_info_body`   | text   | not null
-`spot_duration`   | text   | not null 
+`name`  | string  | not null, indexed, unique     
+`time`   | text   | not null  
+`description`   | text   | not null
+`duration`   | text   | not null 
 `longtitude`   | float   | not null 
 `latitude`   | float   | not null   
 `created_at`    | datetime    | not null 
@@ -91,8 +91,8 @@ column name| data type | details
 :---------- | :---------: | :----------: 
 `id` | integer | not null, primary key   
 `city_id`  | integer  | not null, indexed, foreign key
-`hotelname`  | string  | not null, indexed, unique     
-`hotel_info_body`   | text   | not null
+`name`  | string  | not null, indexed, unique     
+`description`   | text   | not null
 `property_amenities`   | text   | not null 
 `room_features`   | text   | not null 
 `longtitude`   | float   | not null 
@@ -111,13 +111,13 @@ column name| data type | details
 :---------- | :---------: | :----------: 
 `id` | integer | not null, primary key
 `city_id`  | integer  | not null, indexed, foreign key   
-`restaurantname`  | string  | not null, indexed, unique     
-`restaurant_time`   | text   | not null  
-`restaurant_info_body`   | text   | not null
-`restaurant_price_range`   | text   | not null 
-`restaurant_cuisines`   | text   | not null
-`restaurant_special_diets`   | text   | not null
-`restaurant_meals`   | text   | not null
+`name`  | string  | not null, indexed, unique     
+`time`   | text   | not null  
+`description`   | text   | not null
+`price_range`   | text   | not null 
+`cuisines`   | text   | not null
+`special_diets`   | text   | not null
+`meals`   | text   | not null
 `longtitude`   | float   | not null 
 `latitude`   | float   | not null
 `created_at`    | datetime    | not null 
