@@ -74,6 +74,8 @@ column name| data type | details
 `spot_time`   | text   | not null  
 `spot_info_body`   | text   | not null
 `spot_duration`   | text   | not null 
+`longtitude`   | float   | not null 
+`latitude`   | float   | not null   
 `created_at`    | datetime    | not null 
 `updated_at`    | datetime    | not null 
 
@@ -91,6 +93,8 @@ column name| data type | details
 `hotel_info_body`   | text   | not null
 `property_amenities`   | text   | not null 
 `room_features`   | text   | not null 
+`longtitude`   | float   | not null 
+`latitude`   | float   | not null
 `created_at`    | datetime    | not null 
 `updated_at`    | datetime    | not null 
 
@@ -111,12 +115,30 @@ column name| data type | details
 `restaurant_cuisines`   | text   | not null
 `restaurant_special_diets`   | text   | not null
 `restaurant_meals`   | text   | not null
+`longtitude`   | float   | not null 
+`latitude`   | float   | not null
 `created_at`    | datetime    | not null 
 `updated_at`    | datetime    | not null 
 
 * `has_many reviews`
 * `belongs_to cities`
 
+## `photos`
+
+column name | data type | details
+-- | -- | --
+`id` | integer | not null, primary key
+`city_id` | integer | not null, indexed, foreign key
+`spot_id` | integer | not null, indexed, foreign key
+`hotel_id` | integer | not null, indexed, foreign key
+`restaurant_id` | integer | not null, indexed, foreign key
+`created_at` | datetime | not null
+`updated_at` | datetime | not null
+
+* `belong_to city`
+* `belong_to spot`
+* `belong_to hotel`
+* `belong_to restaurant`
 
 ## `likes` (bonus) 
 
