@@ -62,6 +62,7 @@ column name| data type | details
 * `has_many spots`
 * `has_many hotels`
 * `has_many restaurants`
+* `has_many photos`
 
 
 ## `spots`
@@ -80,6 +81,7 @@ column name| data type | details
 `updated_at`    | datetime    | not null 
 
 * `has_many reviews`
+* `has_many photos`
 * `belongs_to cities`
 
 
@@ -99,6 +101,7 @@ column name| data type | details
 `updated_at`    | datetime    | not null 
 
 * `has_many reviews`
+* `has_many photos`
 * `belongs_to cities`
 
 
@@ -121,6 +124,7 @@ column name| data type | details
 `updated_at`    | datetime    | not null 
 
 * `has_many reviews`
+* `has_many photos`
 * `belongs_to cities`
 
 ## `photos`
