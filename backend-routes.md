@@ -25,16 +25,9 @@
 
 ### `hotels`
 + `GET /api/hotels/:hotel_id` - return a specific hotel
++ `GET /api/hotels`
 
 ### `restaurants`
 + `GET /api/restaurants/:restaurant_id` - return a specific restaurant
 
-### `spotslist`
-+ `GET /api/spotslist/:spotlist_id` - return a list of spots
-
-### `hotelslist`
-+ `GET /api/hotelslist/:hotellist_id` - return a list of hotels
-
-### `restaurantslist`
-+ `GET /api/reataurantslist/:restaurantlist_id` - return a list of restaurants
 
