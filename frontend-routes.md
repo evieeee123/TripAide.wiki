@@ -13,13 +13,13 @@
     - `ReviewIndex`
 + `/cities/:cityId`
     - `CityComponent`
-+ `/spotslist/:spotListId`
++ `/spotslist/:cityId`
     - `spotsList`
     - `google map`
-+ `/hotelslist/:hotelListId`
++ `/hotelslist/:cityId`
     - `hotelsList`
     - `google map`
-+ `/restaurantslist/:restaurantsListId`
++ `/restaurantslist/:cityId`
     - `restaurantsList`
     - `google map`
 + `/spots/:spotId`
