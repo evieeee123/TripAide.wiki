@@ -22,12 +22,14 @@
 
 ### `spots`
 + `GET /api/spots/:spot_id` - return a specific spot
++ `GET /api/spots`
 
 ### `hotels`
 + `GET /api/hotels/:hotel_id` - return a specific hotel
-+ `GET /api/hotels`
++ `GET /api/hotels?name=${nameId}` 
 
 ### `restaurants`
 + `GET /api/restaurants/:restaurant_id` - return a specific restaurant
++ `GET /api/restaurants`
 
 
