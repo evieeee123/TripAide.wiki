@@ -23,26 +23,18 @@ column name| data type | details
 column name| data type | details
 :---------- | :---------: | :----------: 
 `id` | integer | not null, primary key   
-`author_id`  | integer  | not null, indexed, foreign key
-`do_id`  | integer  | not null, indexed, foreign key 
-`stay_id`  | integer  | not null, indexed, foreign key 
-`eat_id`  | integer  | not null, indexed, foreign key  
+`author_id`  | integer  | not null, indexed, foreign key 
 `title`   | text   | not null     
-`body`   | text   | not null        
+`body`   | text   | not null 
+`reviewable_id`  | integer  | not null, indexed, foreign key
+`reviewable_type`  | string  | not null         
 `created_at`    | datetime    | not null 
 `updated_at`    | datetime    | not null  
 
 * `author_id` references `users`
 * index on `author_id`
-* `do_id` references `spots`
-* index on `do_id`
-* `stay_id` references `hotels`
-* index on `stay_id`
-* `eat_id` references `restaurants`
 * `belongs_to author`
-* `belongs_to eat`
-* `belongs_to do`
-* `belongs_to stay`
+* `belongs_to reviewable, :polymorphic => true`
 
 
 ## `cities`
@@ -83,6 +75,7 @@ column name| data type | details
 * `has_many reviews`
 * `has_many photos`
 * `belongs_to cities`
+* `has_many :reviews, :as => :reviewable`
 
 
 ## `hotels`
@@ -103,6 +96,7 @@ column name| data type | details
 * `has_many reviews`
 * `has_many photos`
 * `belongs_to cities`
+* `has_many :reviews, :as => :reviewable`
 
 
 ## `restaurants`
@@ -126,6 +120,8 @@ column name| data type | details
 * `has_many reviews`
 * `has_many photos`
 * `belongs_to cities`
+* `has_many :reviews, :as => :reviewable`
+
 
 ## `photos`
 
