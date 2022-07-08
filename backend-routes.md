@@ -35,6 +35,6 @@
 ### `hotelslist`
 + `GET /api/hotelslist/:hotellist_id` - return a list of hotels
 
-### `spotslist`
+### `restaurantslist`
 + `GET /api/reataurantslist/:restaurantlist_id` - return a list of restaurants
 
